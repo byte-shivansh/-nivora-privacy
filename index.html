@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Nivora — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Nivora personal finance application.">
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color-scheme:dark;background:#080c14;color:#edf5fc}
+*{box-sizing:border-box}body{margin:0;line-height:1.7;background:radial-gradient(ellipse at 80% -10%,#23334e 0,transparent 38%),#080c14}
+main{max-width:820px;margin:0 auto;padding:68px 24px 100px}header{border-bottom:1px solid #344254;padding-bottom:28px;margin-bottom:34px}.brand{font-weight:750;letter-spacing:.16em;color:#65fbd2}h1{font-size:clamp(2.3rem,6vw,3.7rem);letter-spacing:-.04em;line-height:1.1;margin:16px 0}h2{font-size:1.28rem;margin-top:34px;color:#c9f4ff}p,li{color:#d3dcea}strong{color:#fff}a{color:#65fbd2}.date{color:#a8bacb;font-size:.9rem}.note{border-left:3px solid #8d9bff;background:#151d2b;padding:16px 20px;border-radius:0 12px 12px 0}footer{border-top:1px solid #344254;margin-top:42px;padding-top:24px;color:#9eb0c3;font-size:.9rem}ul{padding-left:22px}
+@media(prefers-color-scheme:light){:root{background:#f6f9fc;color:#172336;color-scheme:light}body{background:#f6f9fc}p,li{color:#34465b}strong{color:#122134}h2{color:#27465d}.note{background:#e9edf8}.date,footer{color:#546579}}
+</style>
+</head>
+<body><main>
+<header><div class="brand">NIVORA</div><h1>Privacy Policy</h1><p class="date">Effective date: 10 December 2026 · Version 1.0</p><p>Beyond the Balance.</p></header>
+<p>This policy describes how <strong>Nivora</strong>, a personal finance application currently under development and testing, is designed to handle financial information and device permissions. Features and availability may differ between Android and iOS. This policy will be updated as functionality changes and before public distribution.</p>
+<h2>1. Information you choose to enter</h2>
+<p>Nivora can process information you enter or explicitly import, including transaction amounts, currencies, merchants, categories, budgets, bills, reminders, savings or debt-related information, and user preferences. Depending on the feature, the app can also process receipt images, pasted financial notifications, or email messages you deliberately authorize it to access.</p>
+<p><strong>Do not use real financial or banking information during pre-release testing.</strong> Test builds are intended for synthetic data.</p>
+<h2>2. Local storage and security</h2>
+<p>Nivora is designed primarily around on-device financial processing and encrypted local persistence. Supported builds include app-lock and screen-privacy controls. Security features and their exact behavior are dependent on your platform and installed build. No software can promise absolute security.</p>
+<p>Device backups, encrypted export files, system permissions, and any signing or installation tools you use may be governed by separate operating-system or provider policies. Keep backup passwords private.</p>
+<h2>3. Imports, SMS, receipts and Gmail</h2>
+<p>On Android, optional message and Gmail import features may require permission or account authorization. On iOS, the platform does not permit apps to read SMS directly, so user-driven paste and Shortcuts workflows are used instead. Receipt scanning may require camera or photo access.</p>
+<p><strong>Gmail integration is under development.</strong> If enabled in a future build, the app will request Google account authorization for specifically disclosed functionality. You may revoke access through your Google Account permissions. We will describe the precise Gmail scopes, message processing, retention, and deletion behavior before releasing that integration. Gmail content must not be used for advertising or sold. The app should route imported information to a review step before recording a transaction.</p>
+<h2>4. Exchange rates and external services</h2>
+<p>Automatic exchange-rate retrieval is optional and intended to be disabled by default. Enabling an online feature may connect to an external service, which may receive standard technical request information, such as an IP address. Nivora is not represented as being entirely offline when those optional network functions are used.</p>
+<h2>5. Notifications and device permissions</h2>
+<p>Notification permission supports reminders and alerts. Camera and photo permissions support receipt processing where offered. Optional biometric authentication relies on the device's authentication system. Permissions may be changed in device settings.</p>
+<h2>6. Sharing and advertising</h2>
+<p>Nivora is not designed to sell financial records or use transaction contents for targeted advertising. Information you deliberately export or share is handled according to your chosen destination. This statement does not replace review of any future integration or hosting service before release.</p>
+<h2>7. Retention and deletion</h2>
+<p>Financial records are intended to remain on the user's device unless the user chooses to export or import them. Depending on the installed build, transactions may have an undo or recently deleted workflow. Users should verify backup and deletion behavior for their specific version. Disconnecting a third-party account does not necessarily erase previously imported transactions.</p>
+<h2>8. Children and pre-release use</h2>
+<p>Nivora is a financial record-keeping tool, not a banking institution or a service designed to collect information from children. Its pre-release builds are for controlled testing with synthetic information only.</p>
+<h2>9. Changes to this policy</h2>
+<p>We may revise this policy as features, distribution, permissions or data flows change. The effective date on this page will indicate the current published version. Material changes should be reviewed before deployment.</p>
+<h2>10. Questions and requests</h2>
+<p>For privacy-related questions, requests, or concerns, please open an issue in the <a href="https://github.com/byte-shivansh/-nivora-privacy/issues">Nivora privacy repository</a>. Do not include account credentials, receipts, private messages or financial details in a public issue. A dedicated support contact should be added before public release.</p>
+<div class="note"><strong>Pre-release notice.</strong> This policy is a working public draft. It should be checked against the final Android and iOS builds, particularly Gmail permissions, network requests, backup behavior and actual persistence, before being presented as a final app-store privacy disclosure.</div>
+<footer>© 2026 Nivora · Aurora Titanium</footer>
+</main></body></html>
